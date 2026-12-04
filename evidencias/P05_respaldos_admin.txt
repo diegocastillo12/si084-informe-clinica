@@ -1,0 +1,13 @@
+Inventario de respaldos:
+Respaldos y copias revisados: 5
+En la raíz web: 4
+Sin cifrar: 5
+Nunca restaurados: 3
+Respaldos con al menos una excepción: 5
+Cuentas de administración:
+Cuentas revisadas: 6
+Sin doble factor: 6
+Genéricas: 3
+De personas cesadas: 1
+Con acceso posterior al cese: 1
+Cuentas con al menos una excepción: 6

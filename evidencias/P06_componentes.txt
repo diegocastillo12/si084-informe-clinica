@@ -1,0 +1,10 @@
+Sin soporte: php 7.4.3 desde 2022-11-28
+Sin soporte: nginx 1.20.2 desde 2022-05-24
+Versión afectada: wordpress 5.8.1 | Corregida en: 5.8.3 | CVE-2022-21661 | CVSS: 7.5
+Versión afectada: wp-file-manager 6.8 | Corregida en: 6.9 | CVE-2020-25213 | CVSS: 9.8
+Versión afectada: contact-form-7 5.3.1 | Corregida en: 5.3.2 | CVE-2020-35489 | CVSS: 10.0
+Versión afectada: jquery 3.4.1 | Corregida en: 3.5.0 | CVE-2020-11022 | CVSS: 6.1
+Componentes revisados: 7
+Componentes sin soporte: 2
+Componentes con vulnerabilidad conocida: 4
+Componentes con al menos una excepción: 6

@@ -1,0 +1,14 @@
+Accesos revisados: 21427
+Accesos a órdenes ajenas: 47
+Órdenes distintas: 42
+Titulares afectados: 42
+Sesiones distintas: 6
+Accesos a órdenes ajenas por día:
+      5 2026-05-14
+      4 2026-05-15
+      5 2026-06-02
+      1 2026-06-03
+     24 2026-07-19
+      4 2026-08-21
+      1 2026-09-08
+      3 2026-09-25

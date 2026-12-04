@@ -1,0 +1,7 @@
+Cuentas revisadas: 12400
+Con contraseña inicial: 9796 (79.0 %)
+Con 10 o más intentos fallidos: 57
+Con 10 o más intentos y sin bloqueo: 57
+Máximo de intentos fallidos: 412
+Cuentas bloqueadas: 0
+Cuentas con al menos una excepción: 9807

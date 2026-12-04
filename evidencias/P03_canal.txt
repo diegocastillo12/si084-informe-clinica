@@ -1,0 +1,11 @@
+Respuesta HTTP del portal de citas:
+HTTP/1.1 200 OK
+Prueba HTTPS en 8443: HTTP 000
+Formulario de citas:
+<form method="get" action="http://portal.clinica-santalucia.test/citas/">
+Solicitudes a /citas/: 4918
+Solicitudes con parámetros en la URL: 3850
+Solicitudes con DNI: 3850
+Solicitudes con motivo de consulta: 3850
+Solicitudes con especialidad Psiquiatría: 334
+Solicitudes únicas con datos personales o de salud en la URL: 3850
